@@ -1,0 +1,10 @@
+node_modules/
+dist/
+build/
+*.spec
+src-tauri/target/
+src-tauri/binaries/
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
